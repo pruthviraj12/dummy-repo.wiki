@@ -1,1 +1,1 @@
-Welcome to the dummy-repo wiki!
+![](https://github.com/pruthviraj12/dummy-repo/blob/main/roboy.jpg?raw=true)
